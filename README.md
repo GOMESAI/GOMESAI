@@ -26,4 +26,5 @@
   - `Outlier AI` — *Aether Generalist* · `OneForma` — *Project Echo* (`93.52%` / `93.33%`)
   - `Fiocruz` — *Atualização em Saúde Mental, Álcool e outras Drogas* (`xtYnZWyVqN`)
 
+📄 **Interactive Bilingual Resume (PT-BR / EN):** [gomesai.github.io/resume](https://gomesai.github.io/resume/)  
 📫 **LinkedIn:** [linkedin.com/in/gabriel-gomes-599030142](https://www.linkedin.com/in/gabriel-gomes-599030142/)
