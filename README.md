@@ -8,8 +8,8 @@
 ---
 
 ### Anchor Project
-#### [Pediatric SIH/SUS Observatory (0–17y · DATASUS 2015–2025)](https://github.com/GOMESAI/refactored--Data-science-in-healthcare-Project-)
-🔗 **[Live Bilingual Observatory (EN / PT-BR)](https://gomesai.github.io/refactored--Data-science-in-healthcare-Project-/)**
+#### [SIH/SUS Pediatric Hospitalization Observatory (0–17y, 2015–2025)](https://github.com/GOMESAI/sihsus-pediatric-observatory)
+🔗 **[Live Bilingual Observatory (EN / PT-BR)](https://gomesai.github.io/sihsus-pediatric-observatory/)**
 - **Scope:** Strictly pediatric (`0–17y`) SUS hospitalizations across **3 isolated studies** — Mental Health (`Montes Claros`, `132/132` months), Scorpionism (`MG`, `2024`), and COVID-19 (`MG`, `2024`, `B34.2` vs `U07.1=0`).
 - **Scale & Reconciliation:** **`14,308,588`** raw MG rows → **`295,933`** MOC all-ages → **`46,134`** accepted `0–17y` AIHs (`IDENT='1'`, `0` cross-month duplicates) → **`715`** Chapter V (`F00–F99`) AIHs.
 - **Population Rates (`IBGE Censo 2022`, exact Garwood Poisson 95% CI):** MOC Cap. V `11.75/10k` (`9.70–14.10`; `15–17y: 43.67/10k`); MG Scorpionism `9.21/100k` (`8.35–10.14`); MG COVID-19 `3.32/100k` (`2.81–3.90`).
